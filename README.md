@@ -42,7 +42,6 @@ I'm an instructional aide for ROB 311 (How to Build Robots and Make Them Move) a
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
 ![CasADi](https://img.shields.io/badge/-CasADi-1F6FEB)
 
-![WPILib](https://img.shields.io/badge/-WPILib-AC2B37)
 ![CAD](https://img.shields.io/badge/-CAD-lightgrey)
 ![Onshape](https://img.shields.io/badge/-Onshape-blue?logo=onshape&logoColor=white)
 
